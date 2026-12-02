@@ -1,0 +1,162 @@
+{
+  "settings": {
+    "businessName": "Baim Network",
+    "paymentInfo": "BRI : 05990100239531\nJAGO : 100093065580\nSEABANK : 901091982809\nDANA : 082316838005",
+    "waTemplate": "Halo Kak *{nama}* 👋,\n\nBerikut informasi tagihan layanan internet *{usaha}* Anda:\n\n• Paket: *{paket}*\n• Periode: *{bulan}*\n• Nominal: *{nominal}*\n• Jatuh Tempo: *Tgl {jatuh_tempo} {bulan}*\n\nPembayaran dapat dilakukan melalui:\n{rekening}\n\nMohon konfirmasi jika sudah melakukan pembayaran. Terima kasih atas kepercayaannya! 🙏",
+    "router": {
+      "identity": "Mikrotik RB750Gr3",
+      "host": "192.168.88.1",
+      "port": 8728,
+      "user": "admin",
+      "isolirProfile": "ISOLIR"
+    }
+  },
+  "customers": [
+    {
+      "id": "c1796204378127",
+      "name": "RASPI",
+      "phone": "081234567890",
+      "address": "Patrol Baru",
+      "package": "10 Mbps",
+      "price": 100000,
+      "pppoeUser": "baim-raspi@net",
+      "pppoePass": "123456",
+      "ipAddress": "10.10.1.16",
+      "connectionStatus": "online",
+      "uptimeSeconds": 222,
+      "macAddress": "48:A9:8A:94:45:A1",
+      "dueDay": 5,
+      "status": "active"
+    },
+    {
+      "id": "c1796204342217",
+      "name": "WENDA",
+      "phone": "081234567890",
+      "address": "Patrol Baru",
+      "package": "10 Mbps",
+      "price": 100000,
+      "pppoeUser": "baim-wenda@net",
+      "pppoePass": "123456",
+      "ipAddress": "10.10.1.15",
+      "connectionStatus": "online",
+      "uptimeSeconds": 258,
+      "macAddress": "48:A9:8A:74:12:A1",
+      "dueDay": 5,
+      "status": "active"
+    },
+    {
+      "id": "c1796204318624",
+      "name": "NOVAL",
+      "phone": "081234567890",
+      "address": "Patrol Baru",
+      "package": "10 Mbps",
+      "price": 100000,
+      "pppoeUser": "baim-noval@net",
+      "pppoePass": "123456",
+      "ipAddress": "10.10.1.14",
+      "connectionStatus": "online",
+      "uptimeSeconds": 282,
+      "macAddress": "48:A9:8A:45:11:A1",
+      "dueDay": 5,
+      "status": "active"
+    },
+    {
+      "id": "c1796204253970",
+      "name": "FADLI",
+      "phone": "081234567890",
+      "address": "Patrol Baru",
+      "package": "10 Mbps",
+      "price": 100000,
+      "pppoeUser": "baim-fadli@net",
+      "pppoePass": "123456",
+      "ipAddress": "10.10.1.13",
+      "connectionStatus": "online",
+      "uptimeSeconds": 346,
+      "macAddress": "48:A9:8A:59:31:A1",
+      "dueDay": 5,
+      "status": "active"
+    },
+    {
+      "id": "c1796204204425",
+      "name": "INDRI",
+      "phone": "081234567890",
+      "address": "Patrol Baru",
+      "package": "10 Mbps",
+      "price": 100000,
+      "pppoeUser": "baim-indri@net",
+      "pppoePass": "123456",
+      "ipAddress": "10.10.1.12",
+      "connectionStatus": "online",
+      "uptimeSeconds": 396,
+      "macAddress": "48:A9:8A:70:44:A1",
+      "dueDay": 5,
+      "status": "active"
+    },
+    {
+      "id": "c2",
+      "name": "CASMARI",
+      "phone": "081345678902",
+      "address": "Patrol Baru",
+      "package": "10 Mbps",
+      "price": 100000,
+      "pppoeUser": "baim-siti@net",
+      "pppoePass": "siti456",
+      "ipAddress": "10.10.1.12",
+      "connectionStatus": "online",
+      "uptimeSeconds": 692,
+      "macAddress": "C4:AD:34:89:11:B2",
+      "dueDay": 3,
+      "status": "active"
+    }
+  ],
+  "payments": {
+    "2026-12_c1": {
+      "paid": true,
+      "paidDate": "2026-12-02",
+      "method": "Transfer",
+      "amount": 150000
+    },
+    "2026-12_c3": {
+      "paid": true,
+      "paidDate": "2026-12-01",
+      "method": "QRIS",
+      "amount": 200000
+    },
+    "2026-12_c2": {
+      "paid": true,
+      "paidDate": "2026-12-02",
+      "method": "Tunai",
+      "amount": 100000
+    },
+    "2026-12_c1796204378127": {
+      "paid": true,
+      "paidDate": "2026-12-02",
+      "method": "Tunai",
+      "amount": 100000
+    },
+    "2026-12_c1796204342217": {
+      "paid": true,
+      "paidDate": "2026-12-02",
+      "method": "Tunai",
+      "amount": 100000
+    },
+    "2026-12_c1796204318624": {
+      "paid": true,
+      "paidDate": "2026-12-02",
+      "method": "Tunai",
+      "amount": 100000
+    },
+    "2026-12_c1796204253970": {
+      "paid": true,
+      "paidDate": "2026-12-02",
+      "method": "Tunai",
+      "amount": 100000
+    },
+    "2026-12_c1796204204425": {
+      "paid": true,
+      "paidDate": "2026-12-02",
+      "method": "Tunai",
+      "amount": 100000
+    }
+  }
+}
